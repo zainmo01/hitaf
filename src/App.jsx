@@ -69,6 +69,7 @@ const INITIAL_MATCHES = [
         { num: 3, name: 'بالدي', rating: 7.5, x: 84, y: 22 },
         { num: 8, name: 'بيدري', rating: 8.3, x: 36, y: 33 },
         { num: 17, name: 'كاسادو', rating: 7.7, x: 64, y: 33 },
+        
         { num: 19, name: 'يامال', rating: 8.8, x: 18, y: 45 },
         { num: 20, name: 'أولمو', rating: 7.9, x: 50, y: 44 },
         { num: 11, name: 'رافينيا', rating: 8.6, x: 82, y: 45 },
